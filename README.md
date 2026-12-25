@@ -15,17 +15,14 @@ is strapped to the palm, so you can eat without closing your hand.
 
 ## What you need
 
-- A computer. easyholdstrap was only tried on Linux.
+- A computer. easyholdstrap has only been tried on Linux.
 - A 3D printer, with PETG for the pocket, because it has to bend, and PLA or PETG for the
   rest.
 - A 3D model of your fork or spoon, as an `.stl`, `.obj` or `.glb` file. A program or a
   website such as Meshy can make one from photos; a website gets your photos for that.
 - A ruler, or better a calliper.
-- A hook-and-loop strap and a soft pad. The `README.txt` that comes with the files says
-  which kind to buy.
-
-You need two hands to put the holder together, and to set its angles. Take it off for
-that, or let someone help.
+- A hook-and-loop strap and a soft pad. Alongside the 3D models of the parts to print,
+  easyholdstrap gives you a text file, `README.txt`, which says what kind and size to buy.
 
 ## Start it
 
@@ -48,7 +45,7 @@ The dark bar at the top always names one next thing to do. In short:
 
 1. **Utensil.** Load the 3D model of your fork or spoon, and click its two ends. The page
    then shows it on a hand, and asks whether that is how you want to eat with it. After
-   that, type what you measured, and save it. You do this only once for each utensil. To
+   that, type what you measure, and save it. You do this only once for each utensil. To
    look round first, choose “example-fork” from the list.
 2. **Hand.** Choose the left or the right hand, and type how wide your palm is.
 3. **Roll.** If you want, turn the fork or spoon about its own handle.
@@ -83,9 +80,8 @@ holder.
 | Third | “3. Whole holder” | whether it works on your hand |
 
 Print the next one only when the one before has passed.
-**The guide [Print results](docs/print-results.md) says how to try each print**, what to
-do if something does not fit, and has room to write down what happened. A button on the page
-opens it too.
+**The guide [Print results](docs/print-results.md) says how to try each print**, and what
+to do if something does not fit. A button on the page opens it too.
 
 ## Limits
 
@@ -99,8 +95,10 @@ opens it too.
 | Tilt | -20 to 50 degrees, in steps of 10 |
 | Roll | -30 to 30 degrees. Another roll needs a new pocket |
 
-The holder is meant to be low: with the fork level, the middle of its handle at most 40 mm
-off the skin, and the highest part at most 50 mm. The page tells you when yours is higher.
+The holder should stay close to the palm. With the tilt at 0 (the fork lies parallel
+to the palm), the middle of its handle should be no more than 40 mm away from the skin of the
+palm, and the part of the holder farthest from the palm no more than 50 mm. If your holder
+stands out further, the page tells you.
 
 **The holder is made for a palm that looks down when you eat**, or half down and half
 sideways. With the thumb straight up, or with the palm up, food slides off a spoon, and the
@@ -113,20 +111,17 @@ further toward your fingers. If you eat both ways, keep 0 and a swing of 0 to 20
 
 ## What was not checked
 
-The software only checked that each part is one closed solid, and that the parts fit each
-other on the screen. These things were **not** checked:
+The software only checks that each part is one closed solid, and that the parts fit each
+other on the screen. Things **not** checked include:
 
 - how strong the parts are, or how long they last;
-- how they print: no slicing program and no printer was part of the check;
-- a 3D model that was really made from photos. Only models made on the computer were tried;
-- a real hand. The hand on the page is a simple standard hand, as wide as you typed. Your
+- how they print: no slicing program and no printer is part of the check;
+- a 3D model that is really made from photos. Only models made on the computer are tried;
+- a real hand. The hand on the page is a simple standard hand, as wide as you type. Your
   own is different, so try every angle without food first.
 
 Before each meal, turn all three screws with the key until they are tight by hand. The
 `README.txt` says what else to look at then.
-
-Take the holder off if your hand tingles, goes cold or changes colour. Look at the skin
-after each use.
 
 ## For programmers
 
